@@ -1,0 +1,1 @@
+Salin seluruh isi folder ekspor qgis2web ke folder map ini. Pastikan index.html ekspor berada langsung di sini.
